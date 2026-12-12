@@ -1,0 +1,8 @@
+1. mkdir folder
+2. cd folder
+3. python3 -m venv myvenv
+4. source myvenv/Script/activate
+5. pip install streamlit
+6. streamlit --version
+7. streamlit run Programming_Picker/app.py
+8. pip freeze > requirements.txt
